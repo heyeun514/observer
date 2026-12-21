@@ -15,7 +15,10 @@ config({ credentials });
 
 async function main() {
   const imageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/09_제주도 설산 등산.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/09_last_frame.png"
+  );
+  const endImageUrl = encodeURI(
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/10_설산_라면.png"
   );
 
   const result = await higgsfield.subscribe(
@@ -23,8 +26,9 @@ async function main() {
     {
       input: {
         image_url: imageUrl,
+        end_image_url: endImageUrl,
         prompt:
-          "3D Pixar-style animation on a snow-covered mountain wooden stair trail. Holding hands, the man in the navy puffer jacket gently pulls and helps the woman in the pink puffer jacket step up onto the snowy wooden stairs. Both smile warmly and encouragingly at each other as they climb together. Fine snowflakes drift softly through the crisp winter air, and snow-laden pine branches sway slightly in the breeze. Smooth slow dolly-out camera movement revealing the vast snowy mountain landscape, cinematic winter sunlight.",
+          "3D Pixar-style animation. Starting from the snowy mountain stair climb, a gentle swirl of white snowflakes sweeps across the frame from left to right, seamlessly transitioning the scene to the snowy mountain summit bench. As the snow clears, the woman in the pink puffer jacket gently blows on her steaming cup noodles, then looks at the man and both laugh joyfully together. Warm white steam rises from both noodle cups. Smooth dolly-in camera movement, cinematic winter sunlight.",
         duration: 5,
         resolution: "720p",
         aspect_ratio: "adaptive",

@@ -15,7 +15,7 @@ config({ credentials });
 
 async function main() {
   const imageUrl =
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/05_flashback_start_.png";
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/06_practice_freediving.png";
 
   const result = await higgsfield.subscribe(
     "alibaba/wan-3.0/image-to-video",
@@ -23,7 +23,7 @@ async function main() {
       input: {
         image_url: imageUrl,
         prompt:
-          "3D Pixar-style animation with strong 3D depth and parallax. The camera smoothly dollies forward past the pool ladder and bobbing buoys, then dips and submerges beneath the clear turquoise water surface with soft bubbles and shimmering underwater light rays. Rich 3D space, cinematic lighting.",
+          "3D Pixar-style underwater animation. The two freedivers hover weightlessly in the clear blue pool beside the vertical rope. The woman on the left gently raises her hand giving the OK sign and nods with a bright smile, while the man on the right smiles warmly back and nods in response. Their fins, wetsuits, and hair sway softly with the water current. Tiny air bubbles rise toward the orange buoy above, and shimmering sunlight caustics dance across the pool tiles. Smooth slight dolly-in camera movement, cinematic lighting.",
         duration: 5,
         resolution: "720p",
         aspect_ratio: "adaptive",

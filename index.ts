@@ -15,18 +15,15 @@ config({ credentials });
 
 async function main() {
   const imageUrl =
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/03_last_frame.png";
-  const endImageUrl =
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/04_two_shot.png.png";
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/05_flashback_start.png";
 
   const result = await higgsfield.subscribe(
     "alibaba/wan-3.0/image-to-video",
     {
       input: {
         image_url: imageUrl,
-        end_image_url: endImageUrl,
         prompt:
-          "The camera smoothly zooms out from the woman's face to reveal a wide full-body shot of both the 3D animated man in the tuxedo and the woman standing side by side on the wooden stage, smiling warmly together. As they smile, the camera gently cranes upward toward the warm stage lights. Fluid 3D character animation, cinematic lighting.",
+          "Cinematic 3D animation, smooth slow push-in and gentle tilt-down camera movement over the indoor freediving pool. Soft sunlight rays shimmer on the clear blue water surface with gentle ripples and subtle underwater light caustics, creating a peaceful, nostalgic flashback atmosphere. Fluid camera motion, cinematic lighting.",
         duration: 5,
         resolution: "720p",
         aspect_ratio: "adaptive",

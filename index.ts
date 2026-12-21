@@ -14,16 +14,21 @@ if (!credentials || credentials === "your-key-id:your-key-secret") {
 config({ credentials });
 
 async function main() {
-  const imageUrl =
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/06_practice_freediving.png";
+  const imageUrl = encodeURI(
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/06_연습장면_01.png"
+  );
+  const endImageUrl = encodeURI(
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/06_연습장면_02.png"
+  );
 
   const result = await higgsfield.subscribe(
     "alibaba/wan-3.0/image-to-video",
     {
       input: {
         image_url: imageUrl,
+        end_image_url: endImageUrl,
         prompt:
-          "3D Pixar-style underwater animation. The two freedivers hover weightlessly in the clear blue pool beside the vertical rope. The woman on the left gently raises her hand giving the OK sign and nods with a bright smile, while the man on the right smiles warmly back and nods in response. Their fins, wetsuits, and hair sway softly with the water current. Tiny air bubbles rise toward the orange buoy above, and shimmering sunlight caustics dance across the pool tiles. Smooth slight dolly-in camera movement, cinematic lighting.",
+          "3D Pixar-style animation. Starting underwater in the clear blue freediving pool, the two freedivers swim smoothly upward toward the orange buoy at the surface. As they break through the shimmering water surface, they hold onto the orange buoy together while the woman gives the OK sign with her hand, and the man smiles and nods gently in response. Gentle water splashes, rising air bubbles, and warm sunlight streaming through the pool windows. Smooth upward camera motion, cinematic lighting.",
         duration: 5,
         resolution: "720p",
         aspect_ratio: "adaptive",

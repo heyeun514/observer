@@ -26,10 +26,11 @@ async function main() {
         image_url: imageUrl,
         end_image_url: endImageUrl,
         prompt:
-          "The camera smoothly zooms out from the woman's face to reveal a wide full-body shot of both the 3D animated man in the tuxedo and the woman standing side by side on the wooden stage, smiling brightly and speaking to the audience. As they smile together, the camera gently cranes upward toward the warm stage lights. Fluid 3D character animation, cinematic lighting.",
+          "The camera smoothly zooms out from the woman's face to reveal a wide full-body shot of both the 3D animated man in the tuxedo and the woman standing side by side on the wooden stage, smiling warmly together. As they smile, the camera gently cranes upward toward the warm stage lights. Fluid 3D character animation, cinematic lighting.",
         duration: 5,
         resolution: "720p",
         aspect_ratio: "adaptive",
+        generate_audio: false,
       },
       withPolling: true,
     }

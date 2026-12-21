@@ -15,10 +15,7 @@ config({ credentials });
 
 async function main() {
   const imageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/06_연습장면_01.png"
-  );
-  const endImageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/06_연습장면_02.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/07_다음약속.png"
   );
 
   const result = await higgsfield.subscribe(
@@ -26,9 +23,8 @@ async function main() {
     {
       input: {
         image_url: imageUrl,
-        end_image_url: endImageUrl,
         prompt:
-          "3D Pixar-style animation. Starting underwater in the clear blue freediving pool, the two freedivers swim smoothly upward toward the orange buoy at the surface. As they break through the shimmering water surface, they hold onto the orange buoy together while the woman gives the OK sign with her hand, and the man smiles and nods gently in response. Gentle water splashes, rising air bubbles, and warm sunlight streaming through the pool windows. Smooth upward camera motion, cinematic lighting.",
+          "3D Pixar-style animation at an indoor freediving pool deck. The woman with towels around her neck gestures warmly with her left hand as if asking a question, smiling brightly at the man. The man smiles back warmly and nods gently in agreement. Soft sunlight streams through the tall windows, and the pool water shimmers in the background. Smooth subtle arc camera movement orbiting gently from left to right around the two characters, cinematic lighting.",
         duration: 5,
         resolution: "720p",
         aspect_ratio: "adaptive",

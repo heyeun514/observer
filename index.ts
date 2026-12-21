@@ -15,10 +15,7 @@ config({ credentials });
 
 async function main() {
   const imageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/09_last_frame.png"
-  );
-  const endImageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/10_설산_라면.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/11_Ocean_deep.png"
   );
 
   const result = await higgsfield.subscribe(
@@ -26,10 +23,9 @@ async function main() {
     {
       input: {
         image_url: imageUrl,
-        end_image_url: endImageUrl,
         prompt:
-          "3D Pixar-style animation. Starting from the snowy mountain stair climb, a gentle swirl of white snowflakes sweeps across the frame from left to right, seamlessly transitioning the scene to the snowy mountain summit bench. As the snow clears, the woman in the pink puffer jacket gently blows on her steaming cup noodles, then looks at the man and both laugh joyfully together. Warm white steam rises from both noodle cups. Smooth dolly-in camera movement, cinematic winter sunlight.",
-        duration: 5,
+          "3D Pixar-style underwater animation with rich 3D depth. The camera smoothly dives downward and dollies forward into the deep cobalt-blue ocean toward the coral reefs, illuminated by shimmering sunlight rays. Near the end, a large, vibrant school of colorful tropical fish swims swiftly across the foreground close to the camera from left to right, sweeping across the frame like a curtain. Magical and romantic atmosphere, cinematic lighting.",
+        duration: 3,
         resolution: "720p",
         aspect_ratio: "adaptive",
         generate_audio: false,

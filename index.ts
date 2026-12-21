@@ -15,7 +15,7 @@ config({ credentials });
 
 async function main() {
   const imageUrl =
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/05_flashback_start.png";
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/05_flashback_start_.png";
 
   const result = await higgsfield.subscribe(
     "alibaba/wan-3.0/image-to-video",

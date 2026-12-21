@@ -15,9 +15,9 @@ config({ credentials });
 
 async function main() {
   const imageUrl =
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_last_frame.png";
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/03_last_frame.png";
   const endImageUrl =
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/02_peek.png";
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/04_two_shot.png.png";
 
   const result = await higgsfield.subscribe(
     "alibaba/wan-3.0/image-to-video",
@@ -26,7 +26,7 @@ async function main() {
         image_url: imageUrl,
         end_image_url: endImageUrl,
         prompt:
-          "The camera smoothly pulls back in a gentle zoom-out while the 3D animated man in the tuxedo steps slightly to the right side of the wooden stage, gesturing welcomingly. From behind the parted red velvet curtain on the left, the 3D animated woman playfully peeks out, widens her bright smile, and starts stepping forward onto the stage. The heavy red velvet curtain sways naturally under warm backstage spotlights. Fluid 3D character animation, cinematic lighting.",
+          "The camera smoothly zooms out from the woman's face to reveal a wide full-body shot of both the 3D animated man in the tuxedo and the woman standing side by side on the wooden stage, smiling brightly and speaking to the audience. As they smile together, the camera gently cranes upward toward the warm stage lights. Fluid 3D character animation, cinematic lighting.",
         duration: 5,
         resolution: "720p",
         aspect_ratio: "adaptive",

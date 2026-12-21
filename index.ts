@@ -1,5 +1,3 @@
-import fs from "node:fs";
-import path from "node:path";
 import dotenv from "dotenv";
 import { config, higgsfield } from "@higgsfield/client/v2";
 
@@ -16,19 +14,22 @@ if (!credentials || credentials === "your-key-id:your-key-secret") {
 config({ credentials });
 
 async function main() {
-  const imagePath = path.resolve("images/01_sejin_open.png");
-  const imageBase64 = fs.readFileSync(imagePath).toString("base64");
-  const imageUrl = `data:image/png;base64,${imageBase64}`;
+  const imageUrl =
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_last_frame.png";
+  const endImageUrl =
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/02_peek.png";
 
   const result = await higgsfield.subscribe(
-    "bytedance/seedance-2.5/image-to-video",
+    "alibaba/wan-3.0/image-to-video",
     {
       input: {
         image_url: imageUrl,
+        end_image_url: endImageUrl,
         prompt:
-          "The 3D animated man in the tuxedo parts the red velvet curtain, steps forward onto the wooden stage, and stops to bow his head politely in a warm greeting while keeping a friendly smile. After he raises his head, the camera performs a smooth dolly-in toward his face, ending in a close-up shot. The red velvet curtain sways gently behind him under warm backstage spotlights. Fluid 3D character animation, cinematic lighting.",
+          "The camera smoothly pulls back in a gentle zoom-out while the 3D animated man in the tuxedo steps slightly to the right side of the wooden stage, gesturing welcomingly. From behind the parted red velvet curtain on the left, the 3D animated woman playfully peeks out, widens her bright smile, and starts stepping forward onto the stage. The heavy red velvet curtain sways naturally under warm backstage spotlights. Fluid 3D character animation, cinematic lighting.",
         duration: 5,
         resolution: "720p",
+        aspect_ratio: "adaptive",
       },
       withPolling: true,
     }

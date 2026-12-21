@@ -23,7 +23,7 @@ async function main() {
       input: {
         image_url: imageUrl,
         prompt:
-          "Cinematic 3D animation, smooth slow push-in and gentle tilt-down camera movement over the indoor freediving pool. Soft sunlight rays shimmer on the clear blue water surface with gentle ripples and subtle underwater light caustics, creating a peaceful, nostalgic flashback atmosphere. Fluid camera motion, cinematic lighting.",
+          "3D Pixar-style animation with strong 3D depth and parallax. The camera smoothly dollies forward past the pool ladder and bobbing buoys, then dips and submerges beneath the clear turquoise water surface with soft bubbles and shimmering underwater light rays. Rich 3D space, cinematic lighting.",
         duration: 5,
         resolution: "720p",
         aspect_ratio: "adaptive",

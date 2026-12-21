@@ -15,7 +15,7 @@ config({ credentials });
 
 async function main() {
   const imageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/08_한강 같이 걷기.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/09_제주도 설산 등산.png"
   );
 
   const result = await higgsfield.subscribe(
@@ -24,7 +24,7 @@ async function main() {
       input: {
         image_url: imageUrl,
         prompt:
-          "3D Pixar-style animation along the Han River walkway during a warm golden sunset, with Namsan Tower glowing softly in the distance. The man in the navy coat and the woman in the beige coat walk forward side by side at an unhurried, natural pace. The man turns slightly toward the woman and starts sharing a story with a warm, cheerful expression, while she listens fondly and responds with a gentle gesture. Then, both look at each other and burst into bright, joyful laughter together as they keep walking. Their coats and hair sway softly in the cool autumn breeze as golden leaves drift down behind them, and warm sunset light reflects off the rippling river water. Smooth backward tracking camera movement matching their walking speed, cinematic lighting.",
+          "3D Pixar-style animation on a snow-covered mountain wooden stair trail. Holding hands, the man in the navy puffer jacket gently pulls and helps the woman in the pink puffer jacket step up onto the snowy wooden stairs. Both smile warmly and encouragingly at each other as they climb together. Fine snowflakes drift softly through the crisp winter air, and snow-laden pine branches sway slightly in the breeze. Smooth slow dolly-out camera movement revealing the vast snowy mountain landscape, cinematic winter sunlight.",
         duration: 5,
         resolution: "720p",
         aspect_ratio: "adaptive",

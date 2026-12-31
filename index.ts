@@ -15,10 +15,7 @@ config({ credentials });
 
 async function main() {
   const imageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/06_신랑 클로즈업.png"
-  );
-  const endImageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/07_줌아웃_.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/09_jeju_hiking_v2.png"
   );
 
   const result = await higgsfield.subscribe(
@@ -26,10 +23,9 @@ async function main() {
     {
       input: {
         image_url: imageUrl,
-        end_image_url: endImageUrl,
         prompt:
-          "3D Pixar-style animation on the wooden stage. Starting from the close-up of the smiling groom, the camera pulls back slightly to show both the bride and groom standing side by side, and they bow their heads politely together in a warm greeting toward the audience. As they raise their heads holding hands with bright smiles, the camera performs a smooth, sweeping dolly-out to reveal the grand stage, then gently cranes upward toward the bright overhead stage spotlights as warm golden light blooms softly to brighten the scene. Cinematic stage lighting.",
-        duration: 6,
+          "3D Pixar-style animation on a snowy Jeju mountain wooden stair trail. Sejin in the tan puffer jacket turns forward with a bright, encouraging smile and steps energetically up the snowy wooden stairs, while Hyeeun in the light beige puffer jacket climbs steadily up behind him, smiling warmly with rosy cheeks. Both keep their hands free as they hike up together. Soft white breath vapor puffs in the cold air and gentle snowflakes drift in the sunlit sky. Smooth drone-like crane-up and dolly-out camera movement, rising higher while pulling back to reveal the vast snowy mountain valley and pine forests. Cinematic winter lighting.",
+        duration: 5,
         resolution: "720p",
         aspect_ratio: "16:9",
         generate_audio: false,

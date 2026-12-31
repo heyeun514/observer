@@ -15,7 +15,7 @@ config({ credentials });
 
 async function main() {
   const imageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/10_jeju_ramen_v3.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/11_scuba_diving_v1.png"
   );
 
   const result = await higgsfield.subscribe(
@@ -24,8 +24,8 @@ async function main() {
       input: {
         image_url: imageUrl,
         prompt:
-          "3D Pixar-style animation on a snowy Jeju mountain summit bench. Sitting side by side next to a thermos, Hyeeun in the light beige puffer jacket gently blows on the steaming noodles lifted with her chopsticks, then glances warmly at Sejin. Sejin in the tan puffer jacket lifts his steaming noodles and looks back at her, and the two share a natural, relaxed smile and a soft, genuine chuckle together. Warm white steam rises steadily from both cups into the crisp winter air as gentle snowflakes drift across the sunlit snowy peaks behind them. Smooth gentle dolly-in camera movement focusing on their cozy, happy expressions, cinematic winter lighting.",
-        duration: 5,
+          "3D Pixar-style underwater animation in a sunlit coral reef ocean. Hovering weightlessly face to face in black cat-ear diving hoods, the couple gently kicks their fins and floats naturally with the underwater current, keeping their scuba regulators comfortably held in their mouths as they exchange gentle, natural smiles with warm, crinkling eyes and rosy cheeks. A sea turtle glides peacefully across the background while colorful yellow and orange tropical fish swim around the swaying coral reefs in the foreground. Streams of shimmering air bubbles rise continuously from their scuba gear toward the golden-blue sunlight rays piercing the rippling surface above. Toward the end, Sejin looks at Hyeeun with an excited, tender smile as a gentle group of tropical fish drifts across the foreground, creating a natural transition into the proposal scene. Smooth subtle arc camera movement with a gentle dolly-in, rich 3D parallax, magical and romantic atmosphere, cinematic underwater lighting.",
+        duration: 6,
         resolution: "720p",
         aspect_ratio: "16:9",
         generate_audio: false,

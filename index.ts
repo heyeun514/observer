@@ -15,10 +15,7 @@ config({ credentials });
 
 async function main() {
   const imageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/08_02_last_frame.png"
-  );
-  const endImageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/08_03프리다이빙 연습_03.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/13_neck.png"
   );
 
   const result = await higgsfield.subscribe(
@@ -26,9 +23,8 @@ async function main() {
     {
       input: {
         image_url: imageUrl,
-        end_image_url: endImageUrl,
         prompt:
-          "3D Pixar-style animation at the indoor freediving pool surface. Starting from the wide two-shot of both freedivers holding the orange buoy, the camera smoothly pushes in and shifts focus onto Hyeeun in an over-the-shoulder close-up past Sejin. As she lowers her hand to rest on the buoy, Hyeeun looks warmly at Sejin with a calm, gentle smile and understated expression, speaking a brief, sweet line with very subtle, natural lip movement as if softly asking how she did. Gentle water ripples shimmer around them, cinematic lighting.",
+          "3D Pixar-style underwater animation, intimate close-up shot. Held carefully in the diver's hands beneath shimmering golden sunlight rays, the beige velvet jewelry box gently opens slightly wider, revealing the sparkling diamond heart necklace gleaming brilliantly in the water. Soft underwater bubbles float upward around the glowing box as a sea turtle swims peacefully past in the blue background and coral sways softly below. Smooth, very slow dolly-in camera movement focusing on the radiant diamond necklace, magical and romantic atmosphere, cinematic underwater lighting.",
         duration: 4,
         resolution: "720p",
         aspect_ratio: "16:9",

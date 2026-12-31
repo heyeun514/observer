@@ -15,10 +15,10 @@ config({ credentials });
 
 async function main() {
   const imageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/11_last_frame.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/08_01프리다이빙 연습_01.png"
   );
   const endImageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/12_underwater_propose_v2.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/08_02프리다이빙 연습_02_.png"
   );
 
   const result = await higgsfield.subscribe(
@@ -28,8 +28,8 @@ async function main() {
         image_url: imageUrl,
         end_image_url: endImageUrl,
         prompt:
-          '3D Pixar-style underwater animation. Starting with the orange-striped tropical fish swimming close across the foreground, the school of fish finishes gliding smoothly past to the right and clears away. As the fish clear, Sejin\'s excited, tender smiling eyes appear first, and then the camera gently pulls back to reveal the full two-shot: Sejin in the black cat-ear diving hood holding up the "Will you Marry me?" banner toward Hyeeun. Hyeeun brings both hands to her chest, her eyes widening with joyful surprise and emotion, keeping her scuba regulator gently in her mouth as air bubbles rise around them. Shimmering golden-blue sunlight rays pierce the water above, and a sea turtle swims peacefully in the background. Magical and romantic atmosphere, cinematic underwater lighting.',
-        duration: 7,
+          "3D Pixar-style animation. Starting underwater in the clear blue freediving pool, the two freedivers swim smoothly upward beside the vertical rope toward the orange buoy at the surface. As they break through the shimmering water surface, they hold onto the orange buoy together while the woman raises her right hand to give a cheerful OK sign, and the man smiles and nods gently in response. Gentle water splashes, rising air bubbles, and bright sunlight streaming through the pool windows. Smooth upward camera motion following them to the surface, cinematic lighting.",
+        duration: 5,
         resolution: "720p",
         aspect_ratio: "16:9",
         generate_audio: false,

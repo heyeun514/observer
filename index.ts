@@ -15,7 +15,10 @@ config({ credentials });
 
 async function main() {
   const imageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/11_scuba_diving_v1.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/11_last_frame.png"
+  );
+  const endImageUrl = encodeURI(
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/12_underwater_propose_v2.png"
   );
 
   const result = await higgsfield.subscribe(
@@ -23,9 +26,10 @@ async function main() {
     {
       input: {
         image_url: imageUrl,
+        end_image_url: endImageUrl,
         prompt:
-          "3D Pixar-style underwater animation in a sunlit coral reef ocean. Hovering weightlessly face to face in black cat-ear diving hoods, the couple gently kicks their fins and floats naturally with the underwater current, keeping their scuba regulators comfortably held in their mouths as they exchange gentle, natural smiles with warm, crinkling eyes and rosy cheeks. A sea turtle glides peacefully across the background while colorful yellow and orange tropical fish swim around the swaying coral reefs in the foreground. Streams of shimmering air bubbles rise continuously from their scuba gear toward the golden-blue sunlight rays piercing the rippling surface above. Toward the end, Sejin looks at Hyeeun with an excited, tender smile as a gentle group of tropical fish drifts across the foreground, creating a natural transition into the proposal scene. Smooth subtle arc camera movement with a gentle dolly-in, rich 3D parallax, magical and romantic atmosphere, cinematic underwater lighting.",
-        duration: 6,
+          '3D Pixar-style underwater animation. Starting with the orange-striped tropical fish swimming close across the foreground, the school of fish finishes gliding smoothly past to the right and clears away. As the fish clear, Sejin\'s excited, tender smiling eyes appear first, and then the camera gently pulls back to reveal the full two-shot: Sejin in the black cat-ear diving hood holding up the "Will you Marry me?" banner toward Hyeeun. Hyeeun brings both hands to her chest, her eyes widening with joyful surprise and emotion, keeping her scuba regulator gently in her mouth as air bubbles rise around them. Shimmering golden-blue sunlight rays pierce the water above, and a sea turtle swims peacefully in the background. Magical and romantic atmosphere, cinematic underwater lighting.',
+        duration: 7,
         resolution: "720p",
         aspect_ratio: "16:9",
         generate_audio: false,

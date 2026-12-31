@@ -15,10 +15,10 @@ config({ credentials });
 
 async function main() {
   const imageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/08_01프리다이빙 연습_01.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/08_02_last_frame.png"
   );
   const endImageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/08_02프리다이빙 연습_02_.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/08_03프리다이빙 연습_03.png"
   );
 
   const result = await higgsfield.subscribe(
@@ -28,8 +28,8 @@ async function main() {
         image_url: imageUrl,
         end_image_url: endImageUrl,
         prompt:
-          "3D Pixar-style animation. Starting underwater in the clear blue freediving pool, the two freedivers swim smoothly upward beside the vertical rope toward the orange buoy at the surface. As they break through the shimmering water surface, they hold onto the orange buoy together while the woman raises her right hand to give a cheerful OK sign, and the man smiles and nods gently in response. Gentle water splashes, rising air bubbles, and bright sunlight streaming through the pool windows. Smooth upward camera motion following them to the surface, cinematic lighting.",
-        duration: 5,
+          "3D Pixar-style animation at the indoor freediving pool surface. Starting from the wide two-shot of both freedivers holding the orange buoy, the camera smoothly pushes in and shifts focus onto Hyeeun in an over-the-shoulder close-up past Sejin. As she lowers her hand to rest on the buoy, Hyeeun looks warmly at Sejin with a calm, gentle smile and understated expression, speaking a brief, sweet line with very subtle, natural lip movement as if softly asking how she did. Gentle water ripples shimmer around them, cinematic lighting.",
+        duration: 4,
         resolution: "720p",
         aspect_ratio: "16:9",
         generate_audio: false,
@@ -48,7 +48,7 @@ async function main() {
     return;
   }
 
-  console.error(`Request did not complete successfully (status: ${result.status}).`);
+  console.error("Request did not complete successfully:", JSON.stringify(result, null, 2));
   process.exit(1);
 }
 

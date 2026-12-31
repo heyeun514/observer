@@ -15,10 +15,10 @@ config({ credentials });
 
 async function main() {
   const imageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/01_신부등장.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/03_신부인사.png"
   );
   const endImageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/02_신부걸어나오기.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/01_Opening/04_신랑 걸어나오기.png"
   );
 
   const result = await higgsfield.subscribe(
@@ -28,10 +28,10 @@ async function main() {
         image_url: imageUrl,
         end_image_url: endImageUrl,
         prompt:
-          "3D Pixar-style animation on a wooden stage with red velvet curtains and a warm overhead spotlight. The bride in the white wedding dress and veil playfully peeks out from behind the left red velvet curtain with a bright smile, then steps out gracefully into the center spotlight, opening both arms wide in a warm, welcoming gesture. The red velvet curtain sways naturally as she walks out. Smooth slight dolly-in camera movement, cinematic stage lighting.",
-        duration: 5,
+          "3D Pixar-style animation on the wooden stage under a warm overhead spotlight. The bride in the white wedding dress raises her head from her bow and turns her eyes warmly toward the right with a gentle smile. From behind the parted red velvet curtain on the right, the groom in the black tuxedo and bow tie steps out onto the stage with a bright, cheerful smile, walking toward her. Smooth, steady camera, cinematic stage lighting.",
+        duration: 4,
         resolution: "720p",
-        aspect_ratio: "adaptive",
+        aspect_ratio: "16:9",
         generate_audio: false,
       },
       withPolling: true,

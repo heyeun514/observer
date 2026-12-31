@@ -15,7 +15,7 @@ config({ credentials });
 
 async function main() {
   const imageUrl = encodeURI(
-    "https://raw.githubusercontent.com/heyeun514/observer/main/images/09_jeju_hiking_v2.png"
+    "https://raw.githubusercontent.com/heyeun514/observer/main/images/09_jeju_hiking_v3.png"
   );
 
   const result = await higgsfield.subscribe(
@@ -24,7 +24,7 @@ async function main() {
       input: {
         image_url: imageUrl,
         prompt:
-          "3D Pixar-style animation on a snowy Jeju mountain wooden stair trail. Sejin in the tan puffer jacket turns forward with a bright, encouraging smile and steps energetically up the snowy wooden stairs, while Hyeeun in the light beige puffer jacket climbs steadily up behind him, smiling warmly with rosy cheeks. Both keep their hands free as they hike up together. Soft white breath vapor puffs in the cold air and gentle snowflakes drift in the sunlit sky. Smooth drone-like crane-up and dolly-out camera movement, rising higher while pulling back to reveal the vast snowy mountain valley and pine forests. Cinematic winter lighting.",
+          "3D Pixar-style animation on a snowy Jeju mountain wooden stair trail. Sejin in the tan puffer jacket turns forward with a bright, encouraging smile and steps energetically up the snowy wooden stairs, while Hyeeun in the light beige puffer jacket with long brown hair flowing gently in the breeze climbs steadily up behind him, smiling warmly with rosy cheeks. Both keep their hands free as they hike up together. Soft white breath vapor puffs in the cold air and gentle snowflakes drift across the sunlit sky. Smooth drone-like crane-up and dolly-out camera movement, rising higher while pulling back to reveal the vast snowy mountain valley and pine forests. Cinematic winter lighting.",
         duration: 5,
         resolution: "720p",
         aspect_ratio: "16:9",
